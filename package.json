@@ -1,0 +1,10 @@
+{
+  "name": "memorias-do-rio-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página de vendas do livro informativo Rio Antigo Ilustrado — Memórias do Rio",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
